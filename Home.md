@@ -6,9 +6,9 @@ The website will contain 3 main sections - Fanart, Fanfiction, and Trivia. The T
 The Fanart, Fanfiction and Trivia posts can be categorized by what Overwatch hero it is based on, for example - Tracer, Genji, Widowmaker. Fanfiction posts can also be categorized by genre.
 
 # Project Team Description:
-* Marc Hypolite 816016509
-* Adiyah Mohammed 816014197
-* Rongzhen Chen 816014227
+* Marc Hypolite - 816016509: scrum master
+* Adiyah Mohammed - 816014197: UX Designer
+* Rongzhen Chen - 816014227: web content manager 
 
 Website Goals:
 
