@@ -10,13 +10,13 @@ The Fanart, Fanfiction and Trivia posts can be categorized by what Overwatch her
 * Adiyah Mohammed - 816014197: UX Designer
 * Rongzhen Chen - 816014227: web content manager 
 
-Website Goals:
+# Website Goals:
 
-Content Structure:
+# Content Structure:
 
-Website Design:
+# Website Design:
 We chose the Wordpress theme, Looper, since it's aesthetic is suitable for gaming as well as it being easy to customize
 Link to theme:  https://wordpress.org/themes/looper/
 
-Functionality:
+# Functionality:
 
