@@ -14,25 +14,25 @@ The Fanart, Fanfiction and Trivia posts can be categorized by what Overwatch her
 this website is targeted towards people who play the video game overwatch or are fans of the game's characters. The goal of this website is to build a community of Overwatch fans who enjoy creating or viewing art and fiction stories about the game's characters.
 
 # Website Content:
-   Site Map- 
+  ##  Site Map- 
  <a href="https://ibb.co/K28Q755"><img src="https://i.ibb.co/c6sptyy/sitemap.png" alt="sitemap" border="0"></a>
-content type:
+## content type-
  
-Page templates:
-Home
-Register- contains fields for user to enter their information
-Log in- contains fields for user to enter their information
-Fan Art- displays post in chronological order
-Add Fan Art- contains a form 
-Fan Art policy- detailing the policy for posting FanArt
-Fan Fiction- displays post in chronological order
-Add Fan Fiction- contains a form 
-Disclaimer- detailing the policy for posting Fan Fiction
-Trivia- displays post in chronological order
-Add trivia- contains an online form 
-Want to contribute- detailing how to add trivia posts
-Edit profile – have fields for users to change their account information
-Contact – have email address
+## Page templates-
+* Home
+* Register- contains fields for user to enter their information
+* Log in- contains fields for user to enter their information
+* Fan Art- displays post in chronological order
+* Add Fan Art- contains a form 
+* Fan Art policy- detailing the policy for posting FanArt
+* Fan Fiction- displays post in chronological order
+* Add Fan Fiction- contains a form 
+* Disclaimer- detailing the policy for posting Fan Fiction
+* Trivia- displays post in chronological order
+* Add trivia- contains an online form 
+* Want to contribute- detailing how to add trivia posts
+* Edit profile – have fields for users to change their account information
+* Contact – have email address
 
 
 
