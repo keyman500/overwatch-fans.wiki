@@ -11,7 +11,7 @@ The Fanart, Fanfiction and Trivia posts can be categorized by what Overwatch her
 * Rongzhen Chen - 816014227: web content manager 
 
 # Website Goals:
-this website is targeted towards people who play the video game overwatch or are fans of the game's characters. The goal of this website is to build a community of Overwatch fans who enjoy creating art and fiction stories about the game's characters.
+this website is targeted towards people who play the video game overwatch or are fans of the game's characters. The goal of this website is to build a community of Overwatch fans who enjoy creating or viewing art and fiction stories about the game's characters.
 
 
 
