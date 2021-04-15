@@ -13,6 +13,10 @@ The Fanart, Fanfiction and Trivia posts can be categorized by what Overwatch her
 # Website Goals:
 this website is targeted towards people who play the video game overwatch or are fans of the game's characters. The goal of this website is to build a community of Overwatch fans who enjoy creating or viewing art and fiction stories about the game's characters.
 
+# Website Content:
+   Site Map- 
+ <a href="https://ibb.co/K28Q755"><img src="https://i.ibb.co/c6sptyy/sitemap.png" alt="sitemap" border="0"></a>
+
 
 
 # Website Design:
@@ -21,3 +25,5 @@ Link to theme:  https://wordpress.org/themes/looper/
 
 # Functionality:
 
+
+***
