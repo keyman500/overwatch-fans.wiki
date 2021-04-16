@@ -22,13 +22,13 @@ this website is targeted towards people who play the video game overwatch or are
 * Home
 * Register- contains fields for user to enter their information
 * Log in- contains fields for user to enter their information
-* Fan Art- displays post in chronological order
+* Fan Art- displays post in ascending order
 * Add Fan Art- contains a form 
-* Fan Art policy- detailing the policy for posting FanArt
-* Fan Fiction- displays post in chronological order
+* Fan Art policy- detailing the policy for posting Fan Art
+* Fan Fiction- displays post in ascending order
 * Add Fan Fiction- contains a form 
 * Disclaimer- detailing the policy for posting Fan Fiction
-* Trivia- displays post in chronological order
+* Trivia- displays post in ascending order
 * Add trivia- contains an online form 
 * Want to contribute- detailing how to add trivia posts
 * Edit profile – have fields for users to change their account information
