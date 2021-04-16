@@ -31,7 +31,7 @@ this website is targeted towards people who play the video game overwatch or are
 >Trivia data:
 > * >Trivia writing
 ## Categories-
-   The categories of posts are the different characters found in overwatch such as:
+   The categories of posts are the different characters found in overwatch. Some possible categories that can be found are  :
 * Tank heroes 
 * D.Va
 * Orisa
@@ -42,7 +42,9 @@ this website is targeted towards people who play the video game overwatch or are
 * Wrecking Ball
 * Zarya
 * Ashe
-Just to name a few.
+* Bastion
+* Doomfist
+ 
  
 ## Page templates-
 * Home
