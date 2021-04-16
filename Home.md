@@ -42,14 +42,15 @@ Link to theme:  https://wordpress.org/themes/looper/
 The theme currently has no ratings but it has over 600 active installations.
 
 # Functionality:
- ##Queries- there were three custom queries on the web site and all the custom queries were created for the purpose of outputting posts created for the customs posts created Fan Art ,Fan Fiction and Trivia.  
- ##User roles - there were three user roles: *visitor- was able to view post but could not edit any existing posts or create new ones.
-                                            *subscriber-was able to view post , edit any existing posts and create new ones but was not able to add any 
-                                             Trivia posts.
-                                            *admin - was able to view post , edit any existing posts , create new ones including Trivia posts and delete 
-                                             any content.
-
- ##Search-a live working search was available from any page on the website.
-
+ ## Queries- there were three custom queries on the web site and all the custom queries were created for the purpose of outputting posts created for the customs posts created Fan Art ,Fan Fiction and Trivia.  
+ ## User roles - 
+There were three user roles: 
+* visitor- was able to view post but could not edit any existing posts or create new one
+* subscriber-was able to view post , edit any existing posts and create new ones but was not able to add any 
+ Trivia posts.
+* admin - was able to view post , edit any existing posts , create new ones including Trivia posts and delete 
+  any content.
+ ## Search-
+A live working search was available from any page on the website.
 
 ***
