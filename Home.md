@@ -30,6 +30,19 @@ this website is targeted towards people who play the video game overwatch or are
 * Trivia 
 >Trivia data:
 > * >Trivia writing
+## Categories-
+   The categories of posts are the different characters found in overwatch such as:
+* Tank heroes 
+* D.Va
+* Orisa
+* Reinhard
+* Roadhog
+* Sigma 
+* Winston
+* Wrecking Ball
+* Zarya
+* Ashe
+Just to name a few.
  
 ## Page templates-
 * Home
