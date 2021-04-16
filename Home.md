@@ -42,7 +42,8 @@ Link to theme:  https://wordpress.org/themes/looper/
 The theme currently has no ratings but it has over 600 active installations.
 
 # Functionality:
- ## Queries- there were three custom queries on the web site and all the custom queries were created for the purpose of outputting posts created for the customs posts created Fan Art ,Fan Fiction and Trivia.  
+ ## Queries- 
+There were three custom queries on the web site and all the custom queries were created for the purpose of outputting posts created for the customs posts created Fan Art ,Fan Fiction and Trivia.  
  ## User roles - 
 There were three user roles: 
 * visitor- was able to view post but could not edit any existing posts or create new one
