@@ -39,6 +39,7 @@ this website is targeted towards people who play the video game overwatch or are
 # Website Design:
 We chose the Wordpress theme, Looper, since it's aesthetic is suitable for gaming as well as it being easy to customize
 Link to theme:  https://wordpress.org/themes/looper/
+The theme currently has no ratings but it has over 600 active installations.
 
 # Functionality:
 
