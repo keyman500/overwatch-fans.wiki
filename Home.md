@@ -17,6 +17,19 @@ this website is targeted towards people who play the video game overwatch or are
   ##  Site Map- 
  <a href="https://ibb.co/K28Q755"><img src="https://i.ibb.co/c6sptyy/sitemap.png" alt="sitemap" border="0"></a>
 ## content type-
+* Fan Art posts
+> Fan art data:
+> * > Fan art image
+> * > excerpt
+> * > fan art description
+> * > related fan fiction
+* Fan fiction posts
+>fan fiction data:
+>*>fan fiction writing
+>*>related trivia
+* Trivia 
+>Trivia data:
+>*>Trivia writing
  
 ## Page templates-
 * Home
