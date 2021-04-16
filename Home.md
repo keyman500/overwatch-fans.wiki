@@ -25,11 +25,11 @@ this website is targeted towards people who play the video game overwatch or are
 > * > related fan fiction
 * Fan fiction posts
 >fan fiction data:
->*>fan fiction writing
->*>related trivia
+> * >fan fiction writing
+> * >related trivia
 * Trivia 
 >Trivia data:
->*>Trivia writing
+> * >Trivia writing
  
 ## Page templates-
 * Home
